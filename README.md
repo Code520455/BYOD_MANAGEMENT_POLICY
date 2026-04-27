@@ -1,1 +1,1 @@
-# BYOD_MANAGEMENT_POLICY
+This repository contains a cybersecurity policy designed from a Governance, Risk, and Compliance (GRC) perspective for a large enterprise. It addresses key modern workplace risks, including Bring Your Own Device (BYOD), the use of social media on corporate devices, and the personal use of business email systems.  The policy outlines security controls, acceptable use guidelines, and risk mitigation strategies to protect organizational data, ensure regulatory compliance, and promote responsible user behavior across all digital platforms.
